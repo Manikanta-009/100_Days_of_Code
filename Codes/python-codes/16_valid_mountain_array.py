@@ -1,7 +1,3 @@
-# 100 Days of Code Challenge
-
-## Day 16: Valid Mountain Array (Leetcode)
-
 from typing import List
 
 class Solution:
@@ -30,11 +26,3 @@ solution_instance = Solution()
 input_array = [0, 3, 2, 1]
 is_valid_mountain = solution_instance.validMountainArray(input_array)
 print(is_valid_mountain)  # This will print True for the provided input array
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

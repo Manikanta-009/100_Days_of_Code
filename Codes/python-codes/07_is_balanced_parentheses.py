@@ -1,26 +1,11 @@
-# 100 Days of Code Challenge
-
-## Day 7: is_balanced_parentheses Challenge
-
-### Challenge Description
 """
-Given a string containing only the characters '(', ')', '{', '}', '[', and ']',
-determine if the input string's parentheses are balanced.
-
-Input:
-- The input is a string containing parentheses.
-
-Output:
-- Return Balaced/Not Balanced based on the parentheses in the input string 
-
-Example Input:
+Sample input:
 "()[]{}", ([)]
 
-Example Output:
+Sample output:
 ()[]{} is balanced
 ([)] is not balanced.
 """
-### Solution Code
 
 def is_balanced_parentheses(input_string):
     stack = []  # Initialize an empty stack to keep track of opening brackets

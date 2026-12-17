@@ -1,7 +1,3 @@
-# 100 Days of Code Challenge
-
-## Day 27: Longest Palindromic Substring (Leetcode)
-
 class Solution:
     def longestPalindrome(self, s: str) -> str:
         # Store the longest palindromic substring found
@@ -48,13 +44,3 @@ result = solution_instance.longestPalindrome(input_string)
 
 # Print the result, which is the longest palindromic substring
 print(result)
-
-
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

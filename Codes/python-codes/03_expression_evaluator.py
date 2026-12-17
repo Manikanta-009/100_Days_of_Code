@@ -1,27 +1,8 @@
-# 100 Days of Code Challenge
-
-## Day 3: Expression Evaluation Challenge
-
-### Challenge Description
 """
-Write a Python program to evaluate a given mathematical expression.
-
-Input:
-- A string containing numbers and operators separated by spaces.
-
-Output:
-- If the expression format is invalid, print "Invalid expression format." and terminate the program.
-- Otherwise, print the input string, the calculation steps, and the final result.
-
-The expression is valid if:
-- The first and last characters are digits.
-- All numbers are non-negative integers.
-- All operators are +, -, *, /, or %.
-
-Example Input:
+Sample input:
 "1 * 2 * 12 / 6 / 0 + 12 % 9"
 
-Example Output:
+Sample output:
 Input string: 1 * 2 * 12 / 6 / 0 + 12 % 9
 
 Calculation steps:
@@ -34,7 +15,6 @@ Calculation steps:
 
 Final result: 3
 """
-### Solution Code
 
 # Define a function to perform calculations based on operands
 def perform_calculation(left_operand, right_operand, operator):
@@ -44,14 +24,14 @@ def perform_calculation(left_operand, right_operand, operator):
         return left_operand - right_operand
     elif operator == '*':
         return left_operand * right_operand
-    # for divison if it is division by 0 we simply return 0 instead of throwing error 
+    # Return 0 for division or modulo by zero instead of raising an error
     elif operator == '/':
         if right_operand != 0:
             return left_operand / right_operand
         else:
             return 0
     elif operator == '%':
-        return left_operand % right_operand
+        return left_operand % right_operand if right_operand != 0 else 0
 
 # Example expression
 expression = '1 * 2 * 12 / 6 / 0 + 12 % 9'
@@ -100,11 +80,3 @@ while index < len(operators):
 
 # Print the final result
 print("\nFinal result:", result)
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

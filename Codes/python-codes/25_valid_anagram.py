@@ -1,7 +1,3 @@
-# 100 Days of Code Challenge
-
-## Day 25: Valid Anagram (Leetcode)
-
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
         # Check if the lengths of the two strings are different; if so, they can't be anagrams.
@@ -31,12 +27,3 @@ result = solution.isAnagram("listen", "silent")
 
 # Print the result
 print(result)  # This will print True because "listen" and "silent" are anagrams
-
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

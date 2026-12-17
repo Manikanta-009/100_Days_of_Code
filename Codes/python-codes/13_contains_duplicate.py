@@ -1,6 +1,3 @@
-# 100 Days of Code Challenge
-
-## Day 13: Contains Duplicate (Leetcode)
 from typing import List
 
 class Solution:
@@ -29,11 +26,3 @@ print(result)  # This will print False because there are no duplicates in the li
 nums = [1, 2, 3, 4, 1]
 result = solution.containsDuplicate(nums)
 print(result)  # This will print True because there is a duplicate
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

@@ -1,20 +1,5 @@
-# 100 Days of Code Challenge
-
-## Day 4: Spiral Path Matrix Challenge
-
-### Challenge Description
 """
-Given a matrix of integers, your task is to traverse the matrix in a spiral path starting from the top-left corner and moving towards the center in a clockwise direction.
-
-Input:
-- 'matrix' (list of lists): A matrix of integers.
-- 'row_count' (int): Number of rows in the matrix.
-- 'coloumn_count' (int): Number of columns in the matrix.
-
-Output:
-- 'result' (list): A list containing the elements of the matrix in a spiral path.
-
-Example Input:
+Sample input:
 matrix = [
     [1, 2, 3, 4, 5],
     [6, 7, 8, 9, 10],
@@ -26,14 +11,9 @@ matrix = [
 row_count = 6
 coloumn_count = 5
 
-Example Output:
+Sample output:
 [1, 2, 3, 4, 5, 10, 15, 20, 25, 30, 29, 28, 27, 26, 21, 16, 11, 6, 7, 8, 9, 14, 19, 24, 23, 22, 17, 12, 13, 18]
-
-Note:
-- Ensure that the matrix dimensions are correct.
-- The output should contain the elements of the matrix traversed in a spiral path.
 """
-### Solution Code
 
 def spiralPathMatrix(matrix, row_count, column_count):
     # Initialize variables to keep track of the current row and column boundaries
@@ -93,12 +73,3 @@ for row in matrix:
 # Print the elements in spiral order
 print("\nSpiral Path Result:")
 print(result)
-
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

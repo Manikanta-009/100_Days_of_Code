@@ -1,7 +1,3 @@
-# 100 Days of Code Challenge
-
-## Day 14: Product of Array Except Self (Leetcode)
-
 from typing import List
 
 class Solution:
@@ -33,12 +29,3 @@ nums = [1, 2, 3, 4]
 solution = Solution()
 result = solution.productExceptSelf(nums)
 print(result)  # Output will be [24, 12, 8, 6]
-
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

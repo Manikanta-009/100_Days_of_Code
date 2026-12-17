@@ -1,33 +1,19 @@
-# 100 Days of Code Challenge
-
-## Day 5: Prime Anagram Pairs Challenge
-
-### Challenge Description
 """
-Write a Python program to find all prime number anagram pairs within a given range.
-
-A prime number is a positive integer greater than 1 that has no positive integer divisors other than 1 and itself.
-
-An anagram is a word or phrase formed by rearranging the letters of another.
-
-Input:
-- Two positive integer values, 'start' and 'end', defining the range within which to find prime anagram pairs.
-
-Output:
-- For each prime anagram pair found in the range, print the pair.
-
-Example Input:
+Sample input:
 start = 2
 end = 100
 
-Example Output:
+Sample output:
+Prime Anagram Pairs Solution
+----------------------------------------
+Finding prime anagram pairs between 2 and 100:
+
+Prime Anagram Pairs:
 Prime Anagram Pair: (13, 31)
 Prime Anagram Pair: (17, 71)
 Prime Anagram Pair: (37, 73)
 Prime Anagram Pair: (79, 97)
-
 """
-### Solution Code
 
 def is_prime(number):
     if number < 2:
@@ -59,7 +45,7 @@ def find_prime_anagram(start, end):
 
 
 if __name__ == '__main__':
-    print("Prime Anagram Pairs Challenge Solution")
+    print("Prime Anagram Pairs Solution")
     print("-" * 40)
 
     start, end = 2, 100
@@ -71,11 +57,3 @@ if __name__ == '__main__':
         print("Prime Anagram Pairs:\n" + prime_anagrams)
     else:
         print("No prime anagram pairs found in the given range.")
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

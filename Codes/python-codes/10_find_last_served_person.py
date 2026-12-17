@@ -1,32 +1,12 @@
-# 100 Days of Code Challenge
-
-## Day 10: find_last_served_person Challenge
-
-### Challenge Description
 """
-You are given a list of meatball weights and you need to distribute them among a certain number of participants.
-Each day, a fixed quantity of meatballs is taken from the front of the list and served to the current participant.
-If the remaining weight of a meatball is positive, it's put back at the end of the list for the next day.
-The process continues until all meatballs are completely consumed.
-Determine the index of the last person to be served.
-
-Input:
-- meatball_weights (list of integers): A list of integers representing the weights of the meatballs.
-- num_participants (integer): The number of participants.
-- daily_quantity (integer): The quantity of meatballs served to each participant daily.
-
-Output:
-- last_served_person (integer): The index of the last person to be served.
-
-Example Input:
+Sample input:
 meatball_weights = [8, 9, 3, 5]
 num_participants = 4
 daily_quantity = 2
 
-Example Output:
+Sample output:
 Index of the Last Served Person: 3
 """
-### Solution Code
 
 def find_last_served_person(meatball_weights, num_participants, daily_quantity):
     current_person = 1
@@ -56,11 +36,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

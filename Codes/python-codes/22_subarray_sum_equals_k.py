@@ -1,7 +1,3 @@
-# 100 Days of Code Challenge
-
-## Day 22: Subarray Sum Equals K (Leetcode)
-
 from typing import List
 
 class Solution:
@@ -36,12 +32,3 @@ result = solution_instance.subarraySum(nums, k)
 
 # Print the result
 print(result)
-
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

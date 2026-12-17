@@ -1,7 +1,3 @@
-# 100 Days of Code Challenge
-
-## Day 15: Non-decreasing Array (Leetcode)
-
 from typing import List
 
 class Solution:
@@ -32,11 +28,3 @@ print(result)  # Output should be True
 nums = [4,2,1]
 result = solution.checkPossibility(nums)
 print(result)  # Output should be False
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

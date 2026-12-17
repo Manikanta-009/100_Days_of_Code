@@ -1,7 +1,3 @@
-# 100 Days of Code Challenge
-
-## Day 18: Find Minimum in Rotated Sorted Array (Leetcode)
-
 from typing import List
 
 class Solution:
@@ -34,11 +30,3 @@ solution = Solution()
 nums = [3,4,5,1,2]
 result = solution.findMin(nums)
 print("Minimum element:", result)
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

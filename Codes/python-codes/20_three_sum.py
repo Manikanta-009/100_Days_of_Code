@@ -1,7 +1,3 @@
-# 100 Days of Code Challenge
-
-## Day 20: 3Sum (Leetcode)
-
 from typing import List
 
 class Solution:
@@ -41,11 +37,3 @@ solution = Solution()
 nums = [-1, 0, 1, 2, -1, -4]
 result = solution.threeSum(nums)
 print(result)
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

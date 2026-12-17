@@ -1,29 +1,13 @@
-# 100 Days of Code Challenge
-
-## Day 6: Contact Management System Challenge
-
-### Challenge Description
 """
-Design a Python class named 'ContactBook' to implement a contact management
-system that allows users to perform various operations on contacts, such as adding, updating, removing, displaying, and searching.
+Sample input:
+contact_book.add_contact("Python_Developer", ['9900000011', '6633000011'])
+contact_book.update_contact("Java_Developer", new_name="Java_Fullstack_Developer", phone_numbers=['7899009900', '833330000'])
 
-Functionality:
-
-1. The 'add_contact' method should allow users to add a new contact with the provided name and a list of phone numbers.
-   If the contact name already exists, the method should replace the existing phone numbers.
-
-2. The 'remove_contact' method should allow users to remove an existing contact by providing the contact name.
-   If the contact does not exist, the method should not perform any action.
-
-3. The 'update_contact' method should allow users to update an existing contact's name and/or phone numbers.
-   If only the name or phone numbers are provided, the method should update the respective fields.
-
-4. The 'display_contacts' method should display all contacts in the contact book, along with their associated phone numbers.
-
-5. The 'search_contact' method should search for contacts using a keyword (name or phone number).
-   It should display all matching contacts along with their details.
+Sample output:
+Added 'Python_Developer' contact with phone numbers: ['9900000011', '6633000011']
+Name updated: 'Java_Developer' -> 'Java_Fullstack_Developer'
+Phone numbers updated for 'Java_Fullstack_Developer': ['7899009900', '833330000']
 """
-### Solution Code
 
 class ContactBook:
     def __init__(self):
@@ -45,7 +29,8 @@ class ContactBook:
 
     def update_contact(self, contact_name, new_name=None, phone_numbers=None):
         # Check if the contact to be updated exists
-        if self.contacts.get(contact_name) is None:
+        old_phone_numbers = self.contacts.get(contact_name)
+        if old_phone_numbers is None:
             return f"Contact '{contact_name}' is not found."
 
         # If new_name is not provided, keep the existing name
@@ -60,8 +45,8 @@ class ContactBook:
         if contact_name != new_name:
             del self.contacts[contact_name]  # Delete old name entry
             print(f"Name updated: '{contact_name}' -> '{new_name}'")
-        if (phone_numbers != self.contacts.get(contact_name)) or (phone_numbers != self.contacts.get(new_name)):
-            self.contacts[new_name] = phone_numbers  # Add updated contact information
+        self.contacts[new_name] = phone_numbers  # Add updated contact information
+        if phone_numbers != old_phone_numbers:
             print(f"Phone numbers updated for '{new_name}': {phone_numbers}")
         else:
             print("No changes made to the contact information.")
@@ -126,12 +111,3 @@ contact_book.display_contacts()
 
 # Searching for a contact with name/number
 contact_book.search_contact("7")
-
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

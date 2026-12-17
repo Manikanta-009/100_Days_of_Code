@@ -1,32 +1,20 @@
-# 100 Days of Code Challenge
-
-## Day 9: Contiguous Subarray with Largest Sum
-
-### Challenge Description
 """
-Given an array of integers, find the contiguous subarray with the largest sum. Return the sum and the subarray.
-
-Input:
-- 'nums' (list of integers): An array of integers.
-
-Output:
-- 'max_sum' (int): The sum of the maximum subarray.
-- 'max_subarray' (list of integers): The maximum subarray.
-
-Example Input:
+Sample input:
 nums = [1, 1, -3, 6, 8, -9]
 
-Example Output:
+Sample output:
 max_sum = 14
 max_subarray = [6, 8]
 """
-### Solution Code
 
 def find_max_subarray(nums):
-    max_sum = 0
+    if not nums:
+        return 0, []
+
+    max_sum = nums[0]
     current_sum = 0
     start_index = 0
-    end_index = -1
+    end_index = 0
 
     for index, num in enumerate(nums):
         if current_sum <= 0:
@@ -55,11 +43,3 @@ max_sum2, max_sub_array2 = find_max_subarray(nums2)
 print("\nInput Array:", nums2)
 print("Maximum Subarray Sum:", max_sum2)
 print("Maximum Subarray:", max_sub_array2)  # Output: 6, [4, -1, 2, 1]
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

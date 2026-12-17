@@ -1,7 +1,3 @@
-# 100 Days of Code Challenge
-
-## Day 20: Container With Most Water (Leetcode)
-
 from typing import List
 
 class Solution:
@@ -40,11 +36,3 @@ heights = [1, 8, 6, 2, 5, 4, 8, 3, 7]
 # Calculate and print the result
 result = solution.maxArea(heights)
 print("The maximum area of a container formed by the given heights is:", result)
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

@@ -1,40 +1,18 @@
-# 100 Days of Code Challenge
-
-## Day 2: Reorganize String Challenge
-
-### Challenge Description
 """
-Problem Description: Reorganize String
-
-You are given a string 's' consisting of lowercase English letters. 
-Your task is to reorganize the characters in the string in such a way that no two adjacent characters are the same. 
-If it is not possible to reorganize the string to meet this condition, return an empty string.
-
-Input:
-- A string 's' containing lowercase English letters.
-
-Output:
-- Return a string where the characters are reorganized according to the rule above.
-- If it is not possible to reorganize the string, return an empty string.
-
-Example Input:
+Sample input:
 "aabcddaaa"
 
-Example Output:
+Sample output:
 Reorganized: "adadabaca"
-
-Note:
-In the example input, the most frequent character is 'a' with a count of 5, and the total count of characters is 9.
-Since 5 is not more than half of 9, reorganization is possible.
-One possible reorganized string is "acadadaab" where no two adjacent characters are the same.
 """
-### Solution Code
 
 from collections import Counter
 
 def reorganize_string(s):
     # Count the occurrences of each character in the string
     char_counts = Counter(s)
+    if not char_counts:
+        return ""
     
     # Sort characters based on their frequency in descending order
     sorted_chars = sorted(char_counts, key=lambda char: char_counts[char], reverse=True)
@@ -81,11 +59,3 @@ if output:
     print("Reorganized:", output)
 else:
     print("Cannot reorganize.")
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

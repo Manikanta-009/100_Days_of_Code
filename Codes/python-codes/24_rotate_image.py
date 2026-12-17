@@ -1,7 +1,3 @@
-# 100 Days of Code Challenge
-
-## Day 24: Rotate Image (Leetcode)
-
 from typing import List
 
 class Solution:
@@ -39,12 +35,3 @@ solution.rotate(input_matrix)
 # Print the rotated matrix
 for row in input_matrix:
     print(row)
-
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

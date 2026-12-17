@@ -1,12 +1,11 @@
-# 100 Days of Code Challenge
-
-## Day 23: Set Matrix Zeroes (Leetcode)
-
 class Solution:
     def setZeroes(self, matrix):
         """
         Modify the matrix in-place by setting rows and columns to 0 based on zero elements.
         """
+        if not matrix or not matrix[0]:
+            return
+
         num_rows, num_cols = len(matrix), len(matrix[0])
 
         # Check if the first row and first column contain any zeros
@@ -55,11 +54,3 @@ solution.setZeroes(matrix)
 print("\nMatrix After Setting Zeroes:")
 for row in matrix:
     print(row)
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

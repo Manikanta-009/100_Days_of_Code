@@ -1,7 +1,3 @@
-# 100 Days of Code Challenge
-
-## Day 26: Group Anagrams (Leetcode)
-
 # Import the List class from the typing module
 from typing import List
 
@@ -38,12 +34,3 @@ anagram_groups = solution_instance.groupAnagrams(input_strings)
 
 # Print the result
 print(anagram_groups)
-
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

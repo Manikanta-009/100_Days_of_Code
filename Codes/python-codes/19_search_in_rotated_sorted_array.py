@@ -1,7 +1,3 @@
-# 100 Days of Code Challenge
-
-## Day 19: Search in Rotated Sorted Array (Leetcode)
-
 from typing import List
 
 class Solution:
@@ -40,11 +36,3 @@ if result != -1:
     print(f"Target {target} found at index {result}.")
 else:
     print(f"Target {target} was not found in the array.")
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""

@@ -1,7 +1,3 @@
-# 100 Days of Code Challenge
-
-## Day 17: Max Product Subarray (Leetcode)
-
 from typing import List
 
 class Solution:
@@ -40,12 +36,3 @@ res = solution.maxProduct([2,3,-2,4])
 
 # Print the result
 print(res) # output: 6 (2*3)
-
-
-"""
-Connect with me on 
-[LinkedIn](https://www.linkedin.com/in/manikanta-nallam/) 
-for more coding challenges, updates on my 100 days of code journey.
-
-Stay tuned for tomorrow's coding challenge. Happy coding!
-"""
